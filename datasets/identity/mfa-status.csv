@@ -1,0 +1,4 @@
+﻿EmpID,MFAEnabled,MFAType,LastAuthenticatedTime
+EMP-001,True,FIDO2 Security Key,2026-08-03T21:00:00Z
+EMP-002,True,Microsoft Authenticator,2026-08-03T21:15:00Z
+EMP-003,False,None,2026-08-03T18:00:00Z

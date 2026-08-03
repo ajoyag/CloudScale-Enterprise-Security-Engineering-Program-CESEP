@@ -1,0 +1,3 @@
+﻿DeviceID,BitLockerEnabled,EncryptionAlgorithm,KeyBackupLocation
+DEV-001,True,AES-CBC 256,Entra ID Key Vault
+DEV-003,False,None,None

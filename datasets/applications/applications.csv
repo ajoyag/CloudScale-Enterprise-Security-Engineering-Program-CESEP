@@ -1,0 +1,4 @@
+﻿AppID,AppName,Tier,OwnerEmpID,AssetID,DataClassification
+APP-01,Analytics Portal,Tier-1,EMP-002,AST-001,Restricted
+APP-02,Billing System,Tier-1,EMP-003,AST-002,Restricted
+APP-03,Corporate Wiki,Tier-3,EMP-001,None,Internal Only

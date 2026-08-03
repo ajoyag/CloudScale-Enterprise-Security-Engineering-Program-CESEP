@@ -1,0 +1,4 @@
+﻿AssetID,Name,AssetType,OwnerEmpID,Classification
+AST-001,cs-prod-useast-sql-analytics,Database,EMP-002,Restricted
+AST-002,cs-prod-useast-s3-datalake,Storage,EMP-004,Restricted
+AST-003,cs-corp-laptop-001,Workstation,EMP-001,Confidential

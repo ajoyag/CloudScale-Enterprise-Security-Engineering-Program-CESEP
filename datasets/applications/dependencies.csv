@@ -1,0 +1,3 @@
+﻿DependencyID,DependencyName,Version,RepoID,VulnerabilityCVE
+DEP-01,log4j-core,2.14.1,REP-002,CVE-2021-44228
+DEP-02,react-dom,18.2.0,REP-001,None

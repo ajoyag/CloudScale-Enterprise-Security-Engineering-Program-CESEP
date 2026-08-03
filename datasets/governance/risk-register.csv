@@ -1,0 +1,3 @@
+﻿RiskID,Description,Likelihood,Impact,RiskScore,OwnerEmpID
+RSK-01,Exfiltration of database tables due to lack of private endpoints,High,Critical,25,EMP-001
+RSK-02,CI/CD pipeline credentials leak in public log setups,Medium,High,16,EMP-004

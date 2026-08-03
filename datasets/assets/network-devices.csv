@@ -1,0 +1,3 @@
+﻿DeviceID,Hostname,Model,Location,IPAddress
+NET-01,hq-edge-firewall,Palo Alto PA-3410,HQ-01,192.168.1.1
+NET-02,beng-core-switch,Cisco Catalyst 9300,HUB-03,192.168.3.2

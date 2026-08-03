@@ -1,0 +1,3 @@
+﻿CrID,Description,TargetEnvironment,RequestorEmpID,ApprovalStatus
+CR-01,Enforce Azure Policies globally,Production,EMP-004,Approved
+CR-02,Rotate database signing keys,Production,EMP-002,Approved

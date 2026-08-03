@@ -1,0 +1,3 @@
+﻿RiskID,TreatmentStrategy,MitigationAction,TargetCompletionDate
+RSK-01,Mitigate,Enforce Private Endpoints via Azure Policies,2026-09-01
+RSK-02,Mitigate,Integrate dynamic OIDC credentials,2026-08-15

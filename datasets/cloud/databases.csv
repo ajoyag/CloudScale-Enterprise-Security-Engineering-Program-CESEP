@@ -1,0 +1,3 @@
+﻿DatabaseID,DatabaseName,CloudProvider,Engine,EncryptionAtRest
+DB-01,cs-prod-useast-sql-analytics,Azure,SQL Server,True
+DB-02,cs-prod-useast-rds-billing,AWS,PostgreSQL,True

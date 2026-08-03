@@ -1,0 +1,3 @@
+﻿PolicyID,PolicyName,TargetGroup,MFAEnforcement,DeviceComplianceRequired
+CAP-01,Admin-Phishing-Resistant-MFA,GRP-01,FIDO2 Token,True
+CAP-02,Standard-User-MFA,GRP-03,Authenticator App,False

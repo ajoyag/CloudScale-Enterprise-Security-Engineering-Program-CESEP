@@ -1,0 +1,3 @@
+﻿RecID,Description,Severity,Platform,AssignedToEmpID
+REC-01,Enforce private endpoint on blob storage,High,Azure,EMP-004
+REC-02,Enable AWS CloudTrail in all regions,Medium,AWS,EMP-002

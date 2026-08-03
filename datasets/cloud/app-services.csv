@@ -1,0 +1,2 @@
+﻿ServiceID,ServiceName,CloudProvider,HttpsOnly,ResourceGroupID
+AS-01,cs-prod-useast-app-portal,Azure,True,RG-02

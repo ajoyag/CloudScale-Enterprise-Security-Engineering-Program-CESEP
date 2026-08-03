@@ -1,0 +1,3 @@
+﻿EvidenceID,ArtifactName,PhaseRef,StorageLocation
+EVD-01,conditional-access-json,Phase 02,validation/evidence/phase02/
+EVD-02,terraform-vnet-state,Phase 03,validation/evidence/phase03/

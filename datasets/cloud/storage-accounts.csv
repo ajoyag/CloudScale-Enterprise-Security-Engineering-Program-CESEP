@@ -1,0 +1,3 @@
+﻿StorageAccountID,AccountName,CloudProvider,PublicAccessBlocked,EncryptionKeyType
+SA-01,csprodusdatalake,Azure,True,Customer-Managed
+SA-02,cs-prod-useast-s3-rawdata,AWS,True,KMS-CMK

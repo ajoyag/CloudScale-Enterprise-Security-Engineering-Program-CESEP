@@ -1,0 +1,3 @@
+﻿VMID,VMName,CloudProvider,InstanceSize,PrivateIP
+VM-01,cs-prod-vm-web01,Azure,Standard_D2s_v5,10.1.1.4
+VM-02,cs-prod-vm-db01,AWS,t3.medium,10.2.1.8

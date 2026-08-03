@@ -1,0 +1,3 @@
+﻿ApiID,ApiName,UrlEndpoint,AuthType,AppID
+API-01,Customer Ingestion API,https://api.cloudscale.com/ingest,OAuth 2.0,APP-01
+API-02,Billing Reporting API,https://api.cloudscale.com/billing,OAuth 2.0,APP-02

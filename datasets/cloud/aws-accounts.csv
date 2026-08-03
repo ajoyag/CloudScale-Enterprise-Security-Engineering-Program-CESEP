@@ -1,0 +1,4 @@
+﻿AccountID,AccountName,OwnerEmpID,Environment
+ACT-001,SaaS-Core-Processing,EMP-002,Production
+ACT-002,Data-Lake-Store,EMP-004,Production
+ACT-003,Dev-Sandbox-AWS,EMP-002,Non-Production

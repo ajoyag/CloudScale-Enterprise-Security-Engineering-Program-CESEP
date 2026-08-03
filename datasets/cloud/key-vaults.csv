@@ -1,0 +1,3 @@
+﻿VaultID,VaultName,CloudProvider,PurgeProtectionEnabled,PrivateEndpointConfigured
+KV-01,cs-prod-useast-kv-secrets,Azure,True,True
+KV-02,cs-prod-useast-kms-datalake,AWS,True,True

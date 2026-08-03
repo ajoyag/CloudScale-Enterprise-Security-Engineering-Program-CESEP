@@ -1,0 +1,3 @@
+﻿ResourceGroupID,GroupName,SubscriptionID,Location
+RG-01,cs-prod-useast-rg-coreidentity,SUB-001,eastus
+RG-02,cs-prod-useast-rg-analytics,SUB-002,eastus

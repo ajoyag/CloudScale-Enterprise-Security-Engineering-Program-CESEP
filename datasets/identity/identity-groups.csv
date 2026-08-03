@@ -1,0 +1,4 @@
+﻿GroupID,GroupName,Description,SyncSource
+GRP-01,Security-Admins,Full domain access,Entra ID
+GRP-02,Engineering-SREs,Cloud deployment role,AWS Identity Center
+GRP-03,HR-Staff,Employee directory read,Okta

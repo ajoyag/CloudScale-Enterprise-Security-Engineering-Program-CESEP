@@ -1,0 +1,3 @@
+﻿RuleID,RuleName,EnforcementState,BlockedAttemptCount
+ASR-01,Block executable content from email client,Block,12
+ASR-02,Block process creations from PsExec commands,Audit,0

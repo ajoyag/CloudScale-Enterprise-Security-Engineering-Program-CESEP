@@ -1,0 +1,3 @@
+﻿AssignmentID,RoleID,EmpID,Scope
+ASG-001,ROL-01,EMP-001,Tenant-Level
+ASG-002,ROL-02,EMP-002,AWS-Account-ACT-001

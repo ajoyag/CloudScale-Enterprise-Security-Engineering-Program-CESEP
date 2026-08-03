@@ -1,0 +1,3 @@
+﻿HuntID,TargetTechnique,Hypothesis,FindingsCount,AssessorEmpID
+HNT-01,T1566 Phishing,Identify sessions with unmanaged device logins,3,EMP-004
+HNT-02,T1078 Valid Accounts,Detect stale guest accounts elevating roles,0,EMP-001

@@ -1,0 +1,4 @@
+﻿ResourceID,ResourceName,Type,CloudProvider,Environment,AssetID
+RES-001,cs-prod-useast-s3-datalake,S3 Bucket,AWS,Production,AST-002
+RES-002,cs-prod-useast-sql-analytics,SQL Database,Azure,Production,AST-001
+RES-003,cs-dev-uswest-gke-sandbox,GKE Cluster,GCP,Development,None

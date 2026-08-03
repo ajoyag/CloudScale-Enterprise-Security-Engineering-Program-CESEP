@@ -1,0 +1,8 @@
+﻿{
+  "companyName": "CloudScale Technologies",
+  "hq": "Seattle, Washington, USA",
+  "employeeCount": 5120,
+  "industry": "B2B SaaS Analytics",
+  "complianceScopes": ["ISO27001:2022", "SOC2 Type II", "HIPAA", "PCI-DSS v4.0"],
+  "regions": ["us-east-1", "eu-west-2", "ap-south-1"]
+}

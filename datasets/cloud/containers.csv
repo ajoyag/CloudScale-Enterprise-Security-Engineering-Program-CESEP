@@ -1,0 +1,3 @@
+﻿ContainerID,ContainerName,ClusterID,ImageName,Namespace
+CON-01,cs-prod-frontend-pod,K8S-01,analytics-portal-frontend:v2.1,production
+CON-02,cs-prod-ingestion-pod,K8S-02,data-ingestion-service:v1.8,production

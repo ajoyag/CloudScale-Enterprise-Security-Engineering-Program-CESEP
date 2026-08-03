@@ -1,0 +1,4 @@
+﻿OfficeID,City,Country,IPRange,NetworkType
+HQ-01,Seattle,USA,192.168.1.0/24,Primary WAN
+HUB-02,London,UK,192.168.2.0/24,Regional Hub
+HUB-03,Bengaluru,India,192.168.3.0/24,Regional Hub

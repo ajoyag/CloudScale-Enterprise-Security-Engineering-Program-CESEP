@@ -1,0 +1,4 @@
+﻿Platform,BaseScore,TargetScore,CurrentScore,LastEvaluatedDate
+Azure Tenant,45%,85%,68%,2026-08-03T00:00:00Z
+AWS Accounts,38%,80%,55%,2026-08-03T00:00:00Z
+GCP Projects,50%,75%,58%,2026-08-03T00:00:00Z

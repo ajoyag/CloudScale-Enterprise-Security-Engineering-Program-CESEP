@@ -1,0 +1,3 @@
+﻿CisID,ControlName,Priority,ImplementationState
+CIS-5,Account Management,Essential,Configured
+CIS-12,Network Infrastructure,High,Configured

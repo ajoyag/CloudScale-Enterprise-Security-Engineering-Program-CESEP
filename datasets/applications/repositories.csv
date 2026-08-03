@@ -1,0 +1,3 @@
+﻿RepoID,RepoName,Language,OwnerEmpID,BranchProtectionActive
+REP-001,analytics-portal-frontend,JavaScript,EMP-002,True
+REP-002,data-ingestion-service,Go,EMP-004,True

@@ -1,0 +1,4 @@
+﻿DeviceID,Hostname,OS,ComplianceState,LastSyncTime
+DEV-001,cs-corp-laptop-001,Windows 11,Compliant,2026-08-03T23:00:00Z
+DEV-002,cs-corp-laptop-002,macOS Sonoma,Compliant,2026-08-03T22:30:00Z
+DEV-003,cs-corp-laptop-003,Windows 11,NonCompliant,2026-08-03T18:00:00Z

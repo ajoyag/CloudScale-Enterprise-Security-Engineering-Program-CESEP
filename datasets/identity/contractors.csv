@@ -1,0 +1,3 @@
+﻿ContractorID,Name,DepartmentID,Role,Status,OfficeID,ManagerEmpID
+CON-001,Frank White,DEP-01,Contract Developer,Active,HUB-03,EMP-002
+CON-002,Grace Black,DEP-03,Contract Ops,Active,HQ-01,EMP-003

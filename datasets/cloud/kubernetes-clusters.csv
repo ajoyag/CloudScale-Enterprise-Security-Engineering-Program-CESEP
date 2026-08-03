@@ -1,0 +1,3 @@
+﻿ClusterID,ClusterName,CloudProvider,K8sVersion,NetworkPolicyEnforced
+K8S-01,cs-prod-useast-aks-analytics,Azure,1.29.2,True
+K8S-02,cs-prod-useast-eks-core,AWS,1.29.1,True

@@ -1,0 +1,3 @@
+﻿PipelineID,PipelineName,SourceRepoID,SecurityScansConfigured
+PL-01,Build-and-Deploy-Frontend,REP-001,SAST SCA Image
+PL-02,Ingestion-Data-Pipeline,REP-002,SAST SCA Secret

@@ -1,0 +1,3 @@
+﻿ControlID,ControlName,PhaseImplemented,AuditArtifactType
+CON-01,Phishing-Resistant MFA,Phase 02,Conditional Access JSON
+CON-02,Micro-segmentation Enclaves,Phase 03,VNet/VPC Terraform State

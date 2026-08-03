@@ -1,0 +1,4 @@
+﻿RoleID,RoleName,CloudPlatform,Description
+ROL-01,Global Administrator,Azure,Full tenant controls
+ROL-02,AdministratorAccess,AWS,Full organization access
+ROL-03,Security Reader,GCP,Read-only security logs

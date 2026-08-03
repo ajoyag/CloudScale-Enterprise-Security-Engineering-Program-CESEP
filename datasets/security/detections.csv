@@ -1,0 +1,3 @@
+﻿DetectionID,AlertName,KqlQueryReference,ExecutionFrequencyMinutes
+DET-01,Azure SQL Access from non-approved IP,detections/azure-sql-access-violation.kql,15
+DET-02,Log4j CVE payload emulation detected,detections/log4j-cve-attempt.kql,5

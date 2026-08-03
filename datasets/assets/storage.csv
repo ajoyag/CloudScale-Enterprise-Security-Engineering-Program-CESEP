@@ -1,0 +1,3 @@
+﻿StorageID,VolumeName,CapacityGB,EncryptionType
+STG-01,cs-prod-s3-rawdata,51200,KMS-CMK
+STG-02,cs-prod-blob-logs,10240,SSE-Azure

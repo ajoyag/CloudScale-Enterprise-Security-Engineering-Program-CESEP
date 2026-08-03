@@ -1,0 +1,4 @@
+﻿TeamID,TeamName,LeadEmpID,Focus
+SEC-01,Security Engineering,EMP-001,Infrastructure & Identity Security
+SEC-02,SecOps & Threat Hunting,EMP-004,Log Analysis & EDR
+SEC-03,GRC & Compliance,EMP-005,Audit & Risk Treatment

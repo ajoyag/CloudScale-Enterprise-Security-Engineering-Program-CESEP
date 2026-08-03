@@ -1,0 +1,3 @@
+﻿PimID,EmpID,TargetRoleID,ApprovalRequired,MaxDurationHours
+PIM-001,EMP-001,ROL-01,True,4
+PIM-002,EMP-002,ROL-02,False,8

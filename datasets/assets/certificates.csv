@@ -1,0 +1,3 @@
+﻿CertID,CommonName,ExpiryDate,Issuer,OwnerEmpID
+CRT-001,*.cloudscale.com,2027-04-12,DigiCert,EMP-004
+CRT-002,api.cloudscale.com,2026-11-20,Let's Encrypt,EMP-002

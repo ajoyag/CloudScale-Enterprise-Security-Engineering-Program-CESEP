@@ -1,0 +1,4 @@
+﻿DeviceID,DefenderAgentState,AgentVersion,AntivirusEnabled,TamperProtectionActive
+DEV-001,Active,4.18.2,True,True
+DEV-002,Active,4.18.1,True,True
+DEV-003,Active,4.18.2,True,False

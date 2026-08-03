@@ -1,0 +1,4 @@
+﻿BU_ID,UnitName,Criticality,RiskRating
+BU-01,Platform Services,Critical,High
+BU-02,Corporate IT,High,Medium
+BU-03,SecOps & GRC,Critical,High

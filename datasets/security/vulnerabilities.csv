@@ -1,0 +1,4 @@
+﻿VulnID,CVE,TargetResourceID,Severity,Description,Status
+VULN-001,CVE-2024-12345,RES-002,High,Azure SQL database missing private link endpoint,Open
+VULN-002,CVE-2023-3824,RES-003,Medium,PHP version out-of-date in sandbox,Open
+VULN-003,CVE-2021-44228,RES-001,Critical,Log4j exposure on legacy analytical engine,Remediated

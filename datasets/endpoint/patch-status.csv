@@ -1,0 +1,3 @@
+﻿DeviceID,OSVersion,MissingPatchesCount,LastUpdateStatus
+DEV-001,KB5039302,0,Success
+DEV-003,KB5039302,2,Failed

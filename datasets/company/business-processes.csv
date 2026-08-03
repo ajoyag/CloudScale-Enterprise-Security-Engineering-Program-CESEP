@@ -1,0 +1,4 @@
+﻿ProcessID,ProcessName,OwnerBU,Criticality
+PRC-01,SaaS Data Ingestion,BU-01,Critical
+PRC-02,Employee Provisioning,BU-02,Medium
+PRC-03,Security Incident Response,BU-03,Critical

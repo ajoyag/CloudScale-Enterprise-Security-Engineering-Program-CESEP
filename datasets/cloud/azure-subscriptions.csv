@@ -1,0 +1,4 @@
+﻿SubscriptionID,SubscriptionName,OwnerEmpID,Environment
+SUB-001,Enterprise-Shared-Services,EMP-001,Production
+SUB-002,Client-SaaS-Production,EMP-004,Production
+SUB-003,Developer-Sandbox,EMP-002,Non-Production

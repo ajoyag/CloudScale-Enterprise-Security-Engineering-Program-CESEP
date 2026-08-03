@@ -1,0 +1,3 @@
+﻿MetricName,Platform,TargetValue,CurrentValue,Status
+CPU Utilization,AKS Cluster,80%,65%,Healthy
+Log Delivery Latency,Sentinel,15m,8m,Healthy

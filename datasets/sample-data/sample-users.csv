@@ -1,0 +1,6 @@
+﻿EmpID,Name,DepartmentID,Role,Status,OfficeID
+EMP-001,Alice Smith,DEP-05,Director,Active,HQ-01
+EMP-002,Bob Jones,DEP-01,Staff Engineer,Active,HUB-03
+EMP-003,Charlie Brown,DEP-03,Operations Manager,Active,HQ-01
+EMP-004,David Wilson,DEP-01,DevOps Lead,Active,HUB-03
+EMP-005,Eva Green,DEP-02,Sales Director,Active,HUB-02

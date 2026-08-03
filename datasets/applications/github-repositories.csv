@@ -1,0 +1,3 @@
+﻿RepoID,OrgID,RepoName,Visibility,SecretScanningEnabled
+REP-001,GH-01,analytics-portal-frontend,Private,True
+REP-002,GH-01,data-ingestion-service,Private,True

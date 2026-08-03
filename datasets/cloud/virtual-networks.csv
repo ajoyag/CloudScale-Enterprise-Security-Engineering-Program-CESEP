@@ -1,0 +1,3 @@
+﻿VNetID,VNetName,CloudProvider,AddressSpace,ResourceGroupID
+VN-01,cs-prod-useast-vnet-hub,Azure,10.1.0.0/16,RG-01
+VN-02,cs-prod-useast-vpc-datalake,AWS,10.2.0.0/16,None

@@ -1,0 +1,6 @@
+﻿DepartmentID,DepartmentName,BU_ID,PrimaryCloud
+DEP-01,Engineering,BU-01,AWS
+DEP-02,Sales,BU-02,Azure
+DEP-03,Operations,BU-02,Azure
+DEP-04,Product,BU-01,GCP
+DEP-05,Security,BU-03,Azure

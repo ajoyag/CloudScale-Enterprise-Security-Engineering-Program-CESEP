@@ -1,0 +1,3 @@
+﻿Function,Category,Subcategory,MappedControlID
+PR,Authentication,PR.AA-1,CON-01
+PR,Data Security,PR.DS-1,CON-02

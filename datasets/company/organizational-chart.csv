@@ -1,0 +1,5 @@
+﻿NodeID,RoleName,ReportsToNodeID,DepartmentID
+ORG-001,Chief Executive Officer,None,DEP-03
+ORG-002,Chief Information Security Officer,ORG-001,DEP-05
+ORG-003,VP of Engineering,ORG-001,DEP-01
+ORG-004,Director of Security Engineering,ORG-002,DEP-05

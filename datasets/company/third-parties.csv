@@ -1,0 +1,3 @@
+﻿PartnerID,PartnerName,IntegrationMethod,SLALevel
+PRT-01,HealthCorp,Direct API,99.99%
+PRT-02,FinBank,Private Link,99.99%

@@ -1,0 +1,3 @@
+﻿TicketID,Summary,AssignedToEmpID,Status,SlaHours
+TKT-01,PIM role activation failure,EMP-003,Closed,4
+TKT-02,Defender agent update error,EMP-002,Open,12

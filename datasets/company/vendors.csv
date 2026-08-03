@@ -1,0 +1,4 @@
+﻿VendorID,VendorName,ServiceCategory,RiskRating,AssessorEmpID
+VEN-01,Salesforce,CRM SaaS,Medium,EMP-005
+VEN-02,Okta,IAM SaaS,High,EMP-001
+VEN-03,GitHub,CI/CD SaaS,High,EMP-001
